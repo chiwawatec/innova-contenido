@@ -513,6 +513,209 @@
           "titulo": "12. Seguridad que vende"
         }
       ]
+    },
+    {
+      "clave": "metales_avanzado",
+      "nombre": "Metales · Nivel Avanzado",
+      "descripcion": "Nivel avanzado: del cálculo al taller. Nave industrial 20 × 40 con memoria de cálculo y sismo, placas base y pernos de anclaje, escaleras caracol y en U, portón levadizo con guías y resortes, y optimizar cortes, cotizar por kilo y láminas de fabricación. Con práctica en InnovApp en cada clase.",
+      "gratis": false,
+      "precioSoles": 59,
+      "precioAntesSoles": 119,
+      "destacado": true,
+      "enSlider": true,
+      "nivel": "Avanzado",
+      "portada": "portadas/avanzado-curso.jpg",
+      "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/avanzado/avanzado-curso.jpg",
+      "recursos": [],
+      "clases": [
+        {
+          "titulo": "1. Nave industrial 20 × 40 m: cargas, memoria y sismo (Avanzado)",
+          "descripcion": "Nivel avanzado. Cargas muerta, viva (E.020), viento y sismo (E.030: ZUCS/R) con números; fuerza en los cordones, pandeo, correas, deriva de la columna y cruces. Práctica en Techos Metálicos: nave 20 × 40 según norma vs. económico, ¿Cuánto soporta?, Exigencia en 3D y dos precios. Clase de muestra gratis.",
+          "gratis": true,
+          "video": "videos/avanzado-metales-clase-1.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/avanzado-metales-clase-1.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/avanzado/avanzado-c1.jpg",
+          "duracion": "11:21"
+        },
+        {
+          "titulo": "2. Columnas, placas base y pernos de anclaje (Avanzado)",
+          "descripcion": "Nivel avanzado. Articulada o empotrada, tamaño y espesor de la placa, capacidad de los pernos J (A307), tracción por sismo y viento con números, por qué separar los pernos sale más barato, plantilla, nivelación y grout. Práctica en Techos Metálicos → Placas y pernos.",
+          "video": "videos/avanzado-metales-clase-2.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/avanzado-metales-clase-2.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/avanzado/avanzado-c2.jpg",
+          "duracion": "9:02"
+        },
+        {
+          "titulo": "3. Escaleras a medida: caracol y en U (Avanzado)",
+          "descripcion": "Nivel avanzado. Piso terminado a piso terminado, Blondel y A.010 para la escalera en U; en caracol: línea de paso a 2/3, huella, ancho útil, altura libre al dar la vuelta, giro y pasamanos rolado. Práctica: Escalera a medida, 3D y láminas de fabricación.",
+          "video": "videos/avanzado-metales-clase-3.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/avanzado-metales-clase-3.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/avanzado/avanzado-c3.jpg",
+          "duracion": "8:24"
+        },
+        {
+          "titulo": "4. Portón levadizo basculante: pivote, guías y resortes (Avanzado)",
+          "descripcion": "Nivel avanzado. Cómo funciona, medidas de la hoja, pivote a 1/3, vuelo a la calle, rieles y paso libre; estructura de la hoja, resortes y prueba de media altura, orden de fabricación. Práctica: modelo de fábrica, 3D que se abre y materiales.",
+          "video": "videos/avanzado-metales-clase-4.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/avanzado-metales-clase-4.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/avanzado/avanzado-c4.jpg",
+          "duracion": "7:39"
+        },
+        {
+          "titulo": "5. Optimizar cortes, cotizar por kilo y láminas de fabricación (Avanzado)",
+          "descripcion": "Nivel avanzado. Mínimo de barras, disco, retazos útiles y medias barras; peso por kg/m, costo de fabricar un kilo en tu taller y estructura de costos; láminas CM-01, CM-02 y CM-03. Práctica completa con el portón levadizo.",
+          "video": "videos/avanzado-metales-clase-5.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/avanzado-metales-clase-5.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/avanzado/avanzado-c5.jpg",
+          "duracion": "8:02"
+        }
+      ]
+    },
+    {
+      "clave": "experto_proyecto",
+      "nombre": "Nivel Experto · Proyecto completo",
+      "descripcion": "Nivel experto: una casa de 2 pisos de principio a fin dentro de InnovApp. Estructura de concreto con metrado, techo metálico en modo Experto (viga H, sismo, pernos, paredes, Revit), electricidad con cuadro de cargas y unifilar, gasfitería trazada, cocina en L de melamina, puerta principal en CAD con láminas, y el presupuesto de obra con cronograma, adelantos y estado de cuenta. Con práctica en la app en cada clase.",
+      "gratis": false,
+      "precioSoles": 79,
+      "precioAntesSoles": 159,
+      "destacado": true,
+      "enSlider": true,
+      "nivel": "Experto",
+      "portada": "portadas/experto-curso.jpg",
+      "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto/experto-curso.jpg",
+      "recursos": [],
+      "clases": [
+        {
+          "titulo": "1. Casa de 2 pisos: predimensionar, vigas por tramos y metrado (Experto)",
+          "descripcion": "Nivel experto. Pórticos vs. albañilería, área tributaria y columna A = P/(0.45·f'c), vigas L/12 por tramos, losa L/28, metrado sección × largo, materiales por m³ y fierro en varillas. Práctica en Obra Civil: Pro IA, zapatas, vigas, losa, secciones recomendadas, copiar piso, 3D y metrado (35.29 m³, 2 931 kg). Clase de muestra gratis.",
+          "gratis": true,
+          "video": "videos/experto-clase-1.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto-clase-1.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto/experto-c1.jpg",
+          "duracion": "11:01"
+        },
+        {
+          "titulo": "2. Techo metálico experto: viga H, sismo, pernos, paredes y Revit (Experto)",
+          "descripcion": "Nivel experto. Tubo vs. viga H (eje fuerte en el pórtico), sismo E.030 del techo y deriva, placa base y pernos por viento, largueros de paredes, canaleta y bajadas, exportar DXF/IFC. Práctica en Techos Metálicos modo Experto: Asistente, perfiles recomendados, Paredes, Canaletas, Exigencia, Análisis RNE, ¿Cuánto soporta?, Revit y Obra por pisos.",
+          "video": "videos/experto-clase-2.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto-clase-2.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto/experto-c2.jpg",
+          "duracion": "10:55"
+        },
+        {
+          "titulo": "3. Electricidad: cuadro de cargas, demanda y unifilar (Experto)",
+          "descripcion": "Nivel experto. Circuitos y sus límites, potencia instalada, factores de demanda, corriente, cable y llave, diferencial 30 mA y pozo a tierra, caída de tensión, límite monofásico y diagrama unifilar. Práctica en Electricidad sobre el plano de la casa: puntos, sugerir circuitos, trazado, verificación, cuadro de cargas (9 218 W, 46.6 A) y unifilar.",
+          "video": "videos/experto-clase-3.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto-clase-3.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto/experto-c3.jpg",
+          "duracion": "9:27"
+        },
+        {
+          "titulo": "4. Baño y cocina: gasfitería trazada y cocina en L (Experto)",
+          "descripcion": "Nivel experto. Unidades de gasto (Hunter), diámetros, pendientes del desagüe, trampas, ventilación y empalmes; medidas ergonómicas de cocina, despiece, cantos y tableros. Práctica: Gasfitería sobre la casa (trazado automático, verificación y 77 empalmes) y Melamina con Pro IA (cocina en L, despiece, plano de cortes y presupuesto).",
+          "video": "videos/experto-clase-4.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto-clase-4.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto/experto-c4.jpg",
+          "duracion": "8:26"
+        },
+        {
+          "titulo": "5. Carpintería Metálica en CAD: puerta principal y láminas (Experto)",
+          "descripcion": "Nivel experto. Vistas X/Y/Z, tope o inglete y el largo de corte, holguras, bisagras, peso de la hoja, láminas CM-01/02/03 y cortes en barras de 6 m. Práctica en Carpintería Metálica: puerta principal de seguridad, vistas, 3D, plano de fabricación, despiece (4 barras), materiales y presupuesto.",
+          "video": "videos/experto-clase-5.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto-clase-5.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto/experto-c5.jpg",
+          "duracion": "8:29"
+        },
+        {
+          "titulo": "6. Presupuesto de obra, cronograma y cobro (Experto)",
+          "descripcion": "Nivel experto. Costo directo, gastos generales, utilidad e IGV; cronograma y ruta crítica; forma de pago como flujo de caja; adelantos con N° de operación, recordatorio de cobro y enlace para el cliente. Práctica: proyecto, Presupuesto de obra con todos los apartados (S/ 47 118.61), cronograma, documento para el cliente, adelantos y estado de cuenta.",
+          "video": "videos/experto-clase-6.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto-clase-6.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto/experto-c6.jpg",
+          "duracion": "8:57"
+        }
+      ]
+    },
+    {
+      "clave": "experto_ingenieria",
+      "nombre": "Nivel Experto · Ingeniería y taller",
+      "descripcion": "Nivel experto, 2.ª parte: las herramientas de ingeniería de InnovApp. Techos con fuerzas reales (análisis matricial, deriva, Pratt, pies de amigo), uniones soldadas y empernadas con símbolo AWS, concreto armado con láminas E, Modelo BIM con choques, cronograma con ruta crítica y curva S, APU, gasfitería y electricidad expertas, melamina para máquina CNC, portón levadizo y el Día de obra (asistencia, cuaderno y reporte). Con práctica en la app en cada clase.",
+      "gratis": false,
+      "precioSoles": 79,
+      "precioAntesSoles": 159,
+      "destacado": true,
+      "enSlider": true,
+      "nivel": "Experto",
+      "portada": "portadas/experto2-curso.jpg",
+      "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto2/experto2-curso.jpg",
+      "recursos": [],
+      "clases": [
+        {
+          "titulo": "1. Techo con fuerzas reales: análisis matricial, deriva, Pratt y pies de amigo (Experto)",
+          "descripcion": "Nivel experto. De fórmulas a pórtico 3D (método matricial), combinaciones LRFD, sismo V = ZUCS/R·P (4 691 kg) y deriva ≤ 0.01. Práctica en Techos modo Experto: Asistente con Pratt, perfiles con fuerzas reales, Análisis avanzado (momento, deformada, exigencia, memoria = análisis) y una nave que no cumple (deriva 0.0324) que con viga H y pies de amigo queda en 0.0052. Clase de muestra gratis.",
+          "gratis": true,
+          "video": "videos/experto2-clase-1.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto2-clase-1.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto2/experto2-c1.jpg",
+          "duracion": "9:49"
+        },
+        {
+          "titulo": "2. Uniones calculadas: soldadura, pernos y símbolo AWS (Experto)",
+          "descripcion": "Nivel experto. Las 5 uniones de un techo con las fuerzas de la memoria: filete φRn = 0.75·0.60·FEXX·0.707·w (336 kg/cm), empalme al 81 %, cartelas, pernos A307 por corte, aplastamiento y tracción (4 pernos ½\" al 49 %), símbolo AWS. Práctica: tarjeta de uniones, empernada, memoria y lámina CM-02 con detalles.",
+          "video": "videos/experto2-clase-2.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto2-clase-2.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto2/experto2-c2.jpg",
+          "duracion": "8:34"
+        },
+        {
+          "titulo": "3. Concreto armado: vigas, columnas, zapatas y láminas E (Experto)",
+          "descripcion": "Nivel experto. Cargas por piso y U = 1.4 CM + 1.7 CV, viga Mu = wL²/8 (7.79 t·m → 2 Ø ¾\"), columna con cuantía mínima 1 % (25 × 40, 6 Ø ⅝\"), zapatas por presión y punzonamiento, acero en varillas (1 583 kg). Práctica en Obra Civil → Estructuras y las 5 láminas A3.",
+          "video": "videos/experto2-clase-3.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto2-clase-3.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto2/experto2-c3.jpg",
+          "duracion": "9:21"
+        },
+        {
+          "titulo": "4. Modelo BIM: choques antes de vaciar y presupuesto del plano (Experto)",
+          "descripcion": "Nivel experto. Estructura, agua, desagüe y luz en un solo 3D: qué es choque y qué es normal, mangas en el tercio central de la viga, metrado comparado (±5 %), exportar IFC/DXF y el Presupuesto de obra con lo dibujado en el plano (S/ 23 479.14). Práctica en Obra Civil → Modelo BIM.",
+          "video": "videos/experto2-clase-4.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto2-clase-4.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto2/experto2-c4.jpg",
+          "duracion": "8:03"
+        },
+        {
+          "titulo": "5. Cronograma profesional y APU: ruta crítica, curva S y precios unitarios (Experto)",
+          "descripcion": "Nivel experto. Amarres FC/CC/FF con desfase, ruta crítica, días = metrado ÷ (rendimiento × cuadrillas), histograma, curva S programado vs. real, valorización mensual y APU (HH = cuadrilla × jornada ÷ rendimiento; muro de soga S/ 88.44 → 82.89 /m²) ligado al cronograma.",
+          "video": "videos/experto2-clase-5.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto2-clase-5.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto2/experto2-c5.jpg",
+          "duracion": "8:56"
+        },
+        {
+          "titulo": "6. Instalaciones expertas: Hunter, bomba, cortocircuito y pozo a tierra (Experto)",
+          "descripcion": "Nivel experto. Gasfitería: Hunter (15 UG → 0.44 L/s), presión en la ducha, tanque elevado, cisterna y bomba (½ HP), desagüe por UD y lámina IS-01. Electricidad: cortocircuito y capacidad de ruptura, curvas B/C/D, pozo a tierra (15.7 Ω ≤ 25 Ω) y trifásico con balance de fases.",
+          "video": "videos/experto2-clase-6.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto2-clase-6.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto2/experto2-c6.jpg",
+          "duracion": "9:53"
+        },
+        {
+          "titulo": "7. Taller: melamina para máquina CNC y portón levadizo (Experto)",
+          "descripcion": "Nivel experto. Sistema 32, cantos L/A y cara A, plano de perforaciones (24 piezas, 164 agujeros), CSV para seccionadora, etiquetas, DXF por pieza con capas CNC y perforaciones en 3D. Portón levadizo basculante: pivote a ⅓ del alto, vuelo a la calle, rieles, resortes, 3D que abre, plano CM-01 y presupuesto.",
+          "video": "videos/experto2-clase-7.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto2-clase-7.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto2/experto2-c7.jpg",
+          "duracion": "8:11"
+        },
+        {
+          "titulo": "8. Día de obra: semáforo, asistencia, cuaderno y reporte semanal (Experto)",
+          "descripcion": "Nivel experto. Panel del residente con alertas (atrasada, toca cobrar, gasto, sin marcar, sin asiento), asistencia sin GPS (llegó, faltó, salió, pagar según asistencia), cuaderno de obra con N° correlativo y firma (no se edita) y reporte semanal listo para WhatsApp.",
+          "video": "videos/experto2-clase-8.mp4",
+          "videoUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/videos/experto2-clase-8.mp4",
+          "portadaUrl": "https://raw.githubusercontent.com/chiwawatec/innova-contenido/videos/academia/portadas/experto2/experto2-c8.jpg",
+          "duracion": "8:07"
+        }
+      ]
     }
   ],
   "recursos_tecnicos": [
@@ -529,7 +732,69 @@
       "portada": "plantillas/nave-parabolica-12x24.jpg",
       "precioSoles": 9.9,
       "precioAntesSoles": 19.9,
-      "destacado": false
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas en planta",
+          "valor": "12.00 × 24.00 m"
+        },
+        {
+          "etiqueta": "Altura máxima",
+          "valor": "6.85 m"
+        },
+        {
+          "etiqueta": "Peso de la estructura",
+          "valor": "4 179 kg"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "267"
+        },
+        {
+          "etiqueta": "Memoria de cálculo",
+          "valor": "CUMPLE · sismo CUMPLE (fuerzas reales, método matricial)"
+        },
+        {
+          "etiqueta": "Anclaje",
+          "valor": "CUMPLE · Placa base 300×300×16 mm con 4 pernos J Ø 5/8\" (ASTM A307)"
+        },
+        {
+          "etiqueta": "Refuerzos",
+          "valor": "12 pies de amigo · 10 amarres entre columnas · 8 varillas en cruz"
+        },
+        {
+          "etiqueta": "Columnas",
+          "valor": "Tubo Cuadrado 8\" x 8\" x 4.5mm (200x200)"
+        },
+        {
+          "etiqueta": "Cordón superior",
+          "valor": "Tubo Rectangular 100 x 40 x 2.5mm (100x40)"
+        },
+        {
+          "etiqueta": "Cordón inferior",
+          "valor": "Tubo Cuadrado 3\" x 3\" x 2.5mm (75x75)"
+        },
+        {
+          "etiqueta": "Montantes",
+          "valor": "Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (38x38)"
+        },
+        {
+          "etiqueta": "Diagonales",
+          "valor": "Tubo Cuadrado 2\" x 2\" x 1.5mm (50x50)"
+        },
+        {
+          "etiqueta": "Correas",
+          "valor": "Tubo Rectangular 100 x 40 x 2.5mm (100x40)"
+        },
+        {
+          "etiqueta": "Arriostres",
+          "valor": "Tubo Redondo Ø 1 1/2\" x 2.0mm (48.3mm)"
+        },
+        {
+          "etiqueta": "Tensores",
+          "valor": "Varilla lisa Ø 5/8\""
+        }
+      ]
     },
     {
       "clave": "nave15",
@@ -544,7 +809,69 @@
       "portada": "plantillas/nave-parabolica-15x30.jpg",
       "precioSoles": 9.9,
       "precioAntesSoles": 19.9,
-      "destacado": true
+      "destacado": true,
+      "detalles": [
+        {
+          "etiqueta": "Medidas en planta",
+          "valor": "15.00 × 30.00 m"
+        },
+        {
+          "etiqueta": "Altura máxima",
+          "valor": "7.93 m"
+        },
+        {
+          "etiqueta": "Peso de la estructura",
+          "valor": "7 371 kg"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "368"
+        },
+        {
+          "etiqueta": "Memoria de cálculo",
+          "valor": "CUMPLE · sismo CUMPLE (fuerzas reales, método matricial)"
+        },
+        {
+          "etiqueta": "Anclaje",
+          "valor": "CUMPLE · Placa base 300×450×16 mm con 4 pernos J Ø 5/8\" (ASTM A307)"
+        },
+        {
+          "etiqueta": "Refuerzos",
+          "valor": "14 pies de amigo · 12 amarres entre columnas · 8 varillas en cruz"
+        },
+        {
+          "etiqueta": "Columnas",
+          "valor": "Viga W 12\" x 6 1/2\" (W12x26 - 310x165)"
+        },
+        {
+          "etiqueta": "Cordón superior",
+          "valor": "Tubo Cuadrado 3\" x 3\" x 2.5mm (75x75)"
+        },
+        {
+          "etiqueta": "Cordón inferior",
+          "valor": "Tubo Cuadrado 4\" x 4\" x 3.0mm (100x100)"
+        },
+        {
+          "etiqueta": "Montantes",
+          "valor": "Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (38x38)"
+        },
+        {
+          "etiqueta": "Diagonales",
+          "valor": "Tubo Cuadrado 2\" x 2\" x 1.5mm (50x50)"
+        },
+        {
+          "etiqueta": "Correas",
+          "valor": "Tubo Cuadrado 4\" x 4\" x 2.0mm (100x100)"
+        },
+        {
+          "etiqueta": "Arriostres",
+          "valor": "Tubo Redondo Ø 1 1/2\" x 2.0mm (48.3mm)"
+        },
+        {
+          "etiqueta": "Tensores",
+          "valor": "Varilla lisa Ø 5/8\""
+        }
+      ]
     },
     {
       "clave": "nave20",
@@ -559,7 +886,2024 @@
       "portada": "plantillas/nave-parabolica-20x40.jpg",
       "precioSoles": 9.9,
       "precioAntesSoles": 19.9,
-      "destacado": false
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas en planta",
+          "valor": "20.00 × 40.00 m"
+        },
+        {
+          "etiqueta": "Altura máxima",
+          "valor": "9.91 m"
+        },
+        {
+          "etiqueta": "Peso de la estructura",
+          "valor": "12 671 kg"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "554"
+        },
+        {
+          "etiqueta": "Memoria de cálculo",
+          "valor": "CUMPLE · sismo CUMPLE (fuerzas reales, método matricial)"
+        },
+        {
+          "etiqueta": "Anclaje",
+          "valor": "CUMPLE · Placa base 300×450×16 mm con 4 pernos J Ø 5/8\" (ASTM A307)"
+        },
+        {
+          "etiqueta": "Refuerzos",
+          "valor": "18 pies de amigo · 16 amarres entre columnas · 8 varillas en cruz"
+        },
+        {
+          "etiqueta": "Columnas",
+          "valor": "Viga W 12\" x 6 1/2\" (W12x26 - 310x165)"
+        },
+        {
+          "etiqueta": "Cordón superior",
+          "valor": "Tubo Cuadrado 3\" x 3\" x 2.5mm (75x75)"
+        },
+        {
+          "etiqueta": "Cordón inferior",
+          "valor": "Tubo Cuadrado 5\" x 5\" x 3.0mm (125x125)"
+        },
+        {
+          "etiqueta": "Montantes",
+          "valor": "Tubo Cuadrado 2\" x 2\" x 2.0mm (50x50)"
+        },
+        {
+          "etiqueta": "Diagonales",
+          "valor": "Tubo Rectangular 3\" x 2\" x 2.0mm (75x50)"
+        },
+        {
+          "etiqueta": "Correas",
+          "valor": "Tubo Cuadrado 4\" x 4\" x 2.0mm (100x100)"
+        },
+        {
+          "etiqueta": "Arriostres",
+          "valor": "Tubo Redondo Ø 2\" x 2.0mm (60.3mm)"
+        },
+        {
+          "etiqueta": "Tensores",
+          "valor": "Varilla lisa Ø 5/8\""
+        }
+      ]
+    },
+    {
+      "clave": "m_e1",
+      "titulo": "Plantilla Excel: Cotizador de estructura metálica por kg",
+      "categoria": "Plantillas",
+      "tipo": "documento",
+      "descripcion": "Cotiza cualquier estructura metálica por peso. Eliges cada perfil de una lista (+150 tubos, ángulos, platinas, barras, canales y planchas con su peso) y pones largo y cantidad: sale el peso total, el acero con desperdicio, la soldadura, los discos, la pintura (anticorrosivo, esmalte y thinner), la mano de obra de fabricación y montaje, gastos generales, utilidad, IGV y el precio por kg instalado. Ejemplo listo: estructura de cochera 6 × 6 m. Se abre en el visor y editor de la app.",
+      "archivo": "plantillas-metales/Plantilla_Cotizador_Estructura_Metalica_por_kg_InnovApp.xlsx",
+      "portada": "plantillas-metales/portada-excel-cotizador-kg.jpg",
+      "precioSoles": 14.9,
+      "precioAntesSoles": 29.9,
+      "destacado": true,
+      "detalles": [
+        {
+          "etiqueta": "Hojas",
+          "valor": "Datos · Metrado · Presupuesto · Pesos · Planchas"
+        },
+        {
+          "etiqueta": "Perfiles",
+          "valor": "157 con su peso (catálogo de Techos de InnovApp)"
+        },
+        {
+          "etiqueta": "Resultado",
+          "valor": "Precio al cliente y precio por kg instalado"
+        },
+        {
+          "etiqueta": "Ejemplo",
+          "valor": "Cochera 6 × 6 m: 438 kg, S/ 15.03 por kg sin IGV"
+        }
+      ],
+      "tanda": 1,
+      "id": "bib_1796139462348"
+    },
+    {
+      "clave": "m_e2",
+      "titulo": "Plantilla Excel: Cotizador de portones, puertas y rejas por m²",
+      "categoria": "Plantillas",
+      "tipo": "documento",
+      "descripcion": "Cotiza en minutos todo el trabajo de herrería de una casa: eliges el modelo (portón corredizo, batiente, levadizo, puertas, puerta reja, rejas, barandas, ventanas, mamparas y cercos), pones ancho, alto y cantidad, y sale el precio con acero, soldadura, pintura, vidrio, accesorios, fabricación e instalación, más tu ganancia. La tabla de modelos se ajusta con tus propios trabajos.",
+      "archivo": "plantillas-metales/Plantilla_Cotizador_Portones_Puertas_Rejas_m2_InnovApp.xlsx",
+      "portada": "plantillas-metales/portada-excel-portones-m2.jpg",
+      "precioSoles": 9.9,
+      "precioAntesSoles": 19.9,
+      "destacado": true,
+      "detalles": [
+        {
+          "etiqueta": "Modelos",
+          "valor": "12 (portones, puertas, rejas, barandas, ventanas, mamparas, cercos)"
+        },
+        {
+          "etiqueta": "Hasta",
+          "valor": "15 trabajos por cotización"
+        },
+        {
+          "etiqueta": "Resultado",
+          "valor": "Precio unitario, total, IGV, precio por m² y ganancia"
+        },
+        {
+          "etiqueta": "Imprime",
+          "valor": "Hoja horizontal lista para PDF"
+        }
+      ],
+      "tanda": 1,
+      "id": "bib_1796139463673"
+    },
+    {
+      "clave": "m_e3",
+      "titulo": "Plantilla Excel: Tarifario de mano de obra metálica",
+      "categoria": "Plantillas",
+      "tipo": "documento",
+      "descripcion": "Saca cuánto cuesta tu hora y tu día de taller (jornales + gastos fijos) y el precio de mano de obra de 25 trabajos: fabricación de portones, puertas, rejas, barandas, escaleras y estructuras; montaje de techos y coberturas; instalación; pintura y soldadura en obra. Precio = costo del día de la cuadrilla ÷ avance por día + tu utilidad. 8 filas libres para tus propios trabajos.",
+      "archivo": "plantillas-metales/Plantilla_Tarifario_Mano_de_Obra_Metalica_InnovApp.xlsx",
+      "portada": "plantillas-metales/portada-excel-tarifario.jpg",
+      "precioSoles": 9.9,
+      "precioAntesSoles": 19.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Calcula",
+          "valor": "Costo de tu hora y de cada cuadrilla"
+        },
+        {
+          "etiqueta": "Trabajos",
+          "valor": "25 con su avance por día (editable)"
+        },
+        {
+          "etiqueta": "Unidades",
+          "valor": "m², ml, kg, peldaño, unidad, hora"
+        }
+      ],
+      "tanda": 1,
+      "id": "bib_1796139464802"
+    },
+    {
+      "clave": "m_e4",
+      "titulo": "Plantilla Excel: Tabla de pesos de perfiles y planchas",
+      "categoria": "Plantillas",
+      "tipo": "documento",
+      "descripcion": "Tu tabla de consulta y calculadora de acero: tubos cuadrados, rectangulares y redondos, perfiles C, Z y H, ángulos, platinas, fierro liso, cuadrado macizo y canales U, más planchas LAF, LAC, estriadas y galvanizadas. Peso por metro, por barra de 6 m y por plancha, m² de pintura y precio con tu precio por kg. La calculadora suma el peso y el costo de tu trabajo.",
+      "archivo": "plantillas-metales/Plantilla_Tabla_de_Pesos_Perfiles_y_Planchas_InnovApp.xlsx",
+      "portada": "plantillas-metales/portada-excel-pesos.jpg",
+      "precioSoles": 7.9,
+      "precioAntesSoles": 14.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Perfiles",
+          "valor": "157 (tubos del catálogo de Techos + ángulos, platinas, barras, canales)"
+        },
+        {
+          "etiqueta": "Planchas",
+          "valor": "19 (LAF, LAC, estriada, galvanizada)"
+        },
+        {
+          "etiqueta": "Calcula",
+          "valor": "Peso, m² de pintura y costo del acero"
+        }
+      ],
+      "tanda": 1,
+      "id": "bib_1796139466007"
+    },
+    {
+      "clave": "m_e5",
+      "titulo": "Plantilla Excel: Consumo de soldadura, discos y gas",
+      "categoria": "Plantillas",
+      "tipo": "documento",
+      "descripcion": "Calcula cuánta soldadura comprar por cada cordón: filete o bisel en V, tamaño, largo y proceso (E6011, E6013, E7018, MIG o tubular). Sale el peso depositado, los kg de electrodo o alambre, las horas de arco, el gas MIG y los balones, la luz de la máquina y los discos de corte, desbaste y flap. Costo total y costo por metro de cordón.",
+      "archivo": "plantillas-metales/Plantilla_Consumo_Soldadura_Discos_Gas_InnovApp.xlsx",
+      "portada": "plantillas-metales/portada-excel-soldadura.jpg",
+      "precioSoles": 7.9,
+      "precioAntesSoles": 14.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Procesos",
+          "valor": "E6011 · E6013 · E7018 · MIG · tubular"
+        },
+        {
+          "etiqueta": "Uniones",
+          "valor": "Filete y bisel en V"
+        },
+        {
+          "etiqueta": "Resultado",
+          "valor": "Costo de consumibles y por metro de cordón"
+        }
+      ],
+      "tanda": 1,
+      "id": "bib_1796139467189"
+    },
+    {
+      "clave": "m_e6",
+      "titulo": "Plantilla Excel: Pintura anticorrosiva y esmalte",
+      "categoria": "Plantillas",
+      "tipo": "documento",
+      "descripcion": "Saca los galones exactos para pintar una estructura: el área sale del perímetro de cada perfil y de las planchas; el rendimiento, de la ficha técnica (sólidos en volumen y micras por mano) con las pérdidas de brocha o pistola. Galones de anticorrosivo y esmalte por cuartos, thinner, lija y mano de obra; costo por m² y espesor total del sistema.",
+      "archivo": "plantillas-metales/Plantilla_Pintura_Anticorrosiva_y_Esmalte_InnovApp.xlsx",
+      "portada": "plantillas-metales/portada-excel-pintura.jpg",
+      "precioSoles": 7.9,
+      "precioAntesSoles": 14.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Área",
+          "valor": "Del perímetro de cada perfil y planchas a 1 o 2 caras"
+        },
+        {
+          "etiqueta": "Rendimiento",
+          "valor": "10 × sólidos (%) ÷ micras, menos pérdidas"
+        },
+        {
+          "etiqueta": "Resultado",
+          "valor": "Galones a comprar y costo por m²"
+        }
+      ],
+      "tanda": 1,
+      "id": "bib_1796139468322"
+    },
+    {
+      "clave": "m_e7",
+      "titulo": "Plantilla Excel: Control de compras y almacén del taller",
+      "categoria": "Plantillas",
+      "tipo": "documento",
+      "descripcion": "Ordena tu taller: anota compras (proveedor, boleta o factura) y salidas a cada obra; el stock se calcula solo con aviso «COMPRAR» cuando bajas del mínimo, el precio promedio y el valor del almacén. Ves cuánto material se fue a cada obra y llevas la lista de retazos aprovechables.",
+      "archivo": "plantillas-metales/Plantilla_Control_Compras_y_Almacen_InnovApp.xlsx",
+      "portada": "plantillas-metales/portada-excel-compras.jpg",
+      "precioSoles": 9.9,
+      "precioAntesSoles": 19.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Hojas",
+          "valor": "Stock · Por obra · Materiales · Compras · Salidas · Retazos"
+        },
+        {
+          "etiqueta": "Capacidad",
+          "valor": "300 compras y 300 salidas, 60 materiales"
+        },
+        {
+          "etiqueta": "Avisa",
+          "valor": "Cuando un material baja del mínimo"
+        }
+      ],
+      "tanda": 1,
+      "id": "bib_1796139469719"
+    },
+    {
+      "clave": "m_e8",
+      "titulo": "Plantilla Excel: Calculadora de escaleras",
+      "categoria": "Plantillas",
+      "tipo": "documento",
+      "descripcion": "Calcula tu escalera antes de cortar: recta, en L, en U con descanso y caracol. Con la altura de piso a piso salen los contrapasos, el paso con la regla 2c + p, lo que ocupa en planta, el largo de los zancos, la plancha de peldaños y, en el caracol, los gajos, la huella en la línea de paso, la altura libre y el pasamanos. Revisión CUMPLE / REVISAR con la norma (Perú RNE A.010, editable para otro país).",
+      "archivo": "plantillas-metales/Plantilla_Calculadora_de_Escaleras_InnovApp.xlsx",
+      "portada": "plantillas-metales/portada-excel-escaleras.jpg",
+      "precioSoles": 7.9,
+      "precioAntesSoles": 14.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Tipos",
+          "valor": "Recta · En L · En U · Caracol"
+        },
+        {
+          "etiqueta": "Revisa",
+          "valor": "Contrapaso, paso, regla 2c + p, ancho, altura libre"
+        },
+        {
+          "etiqueta": "Norma",
+          "valor": "RNE A.010 (editable)"
+        }
+      ],
+      "tanda": 1,
+      "id": "bib_1796139471133"
+    },
+    {
+      "clave": "m_d1",
+      "titulo": "Diseño editable: Escalera caracol Ø 1.60 m",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Escalera caracol que sube 2.70 m: poste central de 4\", 14 gajos de plancha estriada con brazos en voladizo, descanso de llegada de 90° y pasamanos rolado con barrotes. Armada con el mismo generador de «Escalera a medida» de la app y revisada con su memoria (CUMPLE). Con «Pon tus medidas» cambias la altura y el diámetro; incluye 3D, despiece, cortes optimizados, láminas CM-01/02/03 con el rolado del pasamanos y presupuesto. Se abre en InnovApp → Carpintería Metálica.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/escalera-caracol.json"
+      },
+      "portada": "plantillas-metales/portada-d-caracol.jpg",
+      "precioSoles": 9.9,
+      "precioAntesSoles": 19.9,
+      "destacado": true,
+      "detalles": [
+        {
+          "etiqueta": "Medidas totales (largo × alto)",
+          "valor": "1.59 × 3.60 m × 1.82 m de fondo"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "106"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo Redondo 1\" x 1.5mm (37.8 m) · Tubo Cuadrado 2\" x 2\" x 2.0mm (22.4 m) · Tubo Redondo 2\" x 2.0mm (12.8 m)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas»"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796139911829"
+    },
+    {
+      "clave": "m_d2",
+      "titulo": "Diseño editable: Escalera en U con descanso",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Escalera en U de dos tramos paralelos de 0.90 m con descanso a media altura sobre columnas, peldaños de plancha estriada y baranda. Llega a 2.70 m. Perfiles revisados por la app (CUMPLE). 3D, despiece, láminas y presupuesto. Se abre en InnovApp → Carpintería Metálica.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/escalera-en-u-con-descanso.json"
+      },
+      "portada": "plantillas-metales/portada-d-escalera-u.jpg",
+      "precioSoles": 5.9,
+      "precioAntesSoles": 11.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas totales (largo × alto)",
+          "valor": "3.20 × 3.60 m × 1.90 m de fondo"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "50"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo Cuadrado 4\" x 4\" x 2.0mm (15.8 m) · Tubo Cuadrado 2\" x 2\" x 2.0mm (12.4 m) · Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.8mm (5.4 m)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas»"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796139913328"
+    },
+    {
+      "clave": "m_d3",
+      "titulo": "Diseño editable: Cerco perimétrico 10 m",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Cerco de 10 m × 2.20 m en 4 paños de 2.50 m: columnas de 2\" × 2\" × 2 mm, marco de 1.5\" × 1.5\" y barrotes de 1\" × 1\" cada 12 cm. Cambia el largo con «Pon tus medidas». 3D, despiece, cortes en barras de 6 m y presupuesto. Se abre en InnovApp → Carpintería Metálica.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/cerco-perimetrico.json"
+      },
+      "portada": "plantillas-metales/portada-d-cerco.jpg",
+      "precioSoles": 5.9,
+      "precioAntesSoles": 11.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas totales (largo × alto)",
+          "valor": "10.00 × 2.20 m"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "91"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo Cuadrado 1\" x 1\" x 1.2mm (176.0 m) · Tubo Cuadrado 2\" x 2\" x 2.0mm (31.0 m) · Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (24.4 m)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas»"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796139914581"
+    },
+    {
+      "clave": "m_d4",
+      "titulo": "Diseño editable: Puerta de calle de una hoja 1.00 × 2.20 m",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Puerta de fachada de plancha completa LAC 1/16\" con travesaño al medio, 3 bisagras de carga, chapa de 3 golpes y mirilla. 3D, despiece y presupuesto. Se abre en InnovApp → Carpintería Metálica.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/puerta-calle-una-hoja.json"
+      },
+      "portada": "plantillas-metales/portada-d-puerta-calle.jpg",
+      "precioSoles": 5.9,
+      "precioAntesSoles": 11.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas totales (largo × alto)",
+          "valor": "1.00 × 2.20 m"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "10"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (6.4 m) · Tubo Rectangular 3\" x 1 1/2\" x 2.0mm (5.4 m) · Tubo Rectangular 2\" x 1\" x 1.5mm (1.0 m)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas»"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796139915920"
+    },
+    {
+      "clave": "m_d5",
+      "titulo": "Diseño editable: Puerta reja de protección 1.00 × 2.20 m",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Puerta reja para poner delante de la puerta principal: barrotes de 1\" × 1\" cada 11 cm, travesaño al centro y zócalo de plancha contra patadas. 3D, despiece y presupuesto. Se abre en InnovApp → Carpintería Metálica.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/puerta-reja-proteccion.json"
+      },
+      "portada": "plantillas-metales/portada-d-puerta-reja.jpg",
+      "precioSoles": 5.9,
+      "precioAntesSoles": 11.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas totales (largo × alto)",
+          "valor": "1.00 × 2.20 m"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "18"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo Cuadrado 1\" x 1\" x 1.2mm (14.4 m) · Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (6.4 m) · Tubo Rectangular 3\" x 1 1/2\" x 2.0mm (5.4 m)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas»"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796139917066"
+    },
+    {
+      "clave": "m_d6",
+      "titulo": "Diseño editable: Baranda de escalera recta",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Baranda inclinada para escalera que sube 2.70 m en 4.40 m: pasamanos redondo de 2\", postes de 2\" × 2\", riel inferior y barrotes de 3/4\" cada 11 cm (luz menor de 13 cm, segura para niños). Revisada por la app (CUMPLE). Cambia el largo y el alto con «Pon tus medidas». Se abre en InnovApp → Carpintería Metálica.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/baranda-escalera.json"
+      },
+      "portada": "plantillas-metales/portada-d-baranda-escalera.jpg",
+      "precioSoles": 5.9,
+      "precioAntesSoles": 11.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas totales (largo × alto)",
+          "valor": "4.40 × 3.60 m"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "45"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo Cuadrado 3/4\" x 3/4\" x 1.2mm (31.2 m) · Tubo Cuadrado 2\" x 2\" x 2.0mm (8.8 m) · Tubo Redondo 2\" x 2.0mm (5.2 m)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas»"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796139918414"
+    },
+    {
+      "clave": "m_d7",
+      "titulo": "Diseño editable: Mesa de trabajo de taller 2.00 × 0.80 m",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Mesa de taller pesada de tubo 2\" × 2\" × 2 mm con bastidor, travesaños bajos y cubierta de plancha; alto 0.90 m para trabajar de pie. 3D, despiece y presupuesto. Se abre en InnovApp → Carpintería Metálica.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/mesa-trabajo-taller.json"
+      },
+      "portada": "plantillas-metales/portada-d-mesa-taller.jpg",
+      "precioSoles": 5.9,
+      "precioAntesSoles": 11.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas totales (largo × alto)",
+          "valor": "1.88 × 0.90 m × 0.68 m de fondo"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "15"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo Cuadrado 2\" x 2\" x 2.0mm (8.7 m) · Tubo Rectangular 2\" x 1\" x 1.5mm (7.7 m)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas»"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796139919922"
+    },
+    {
+      "clave": "m_d8",
+      "titulo": "Diseño editable: Estante industrial de carga 2.00 × 0.60 × 2.10 m",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Estante para almacén o taller: 4 parantes de 2\" × 2\", 5 niveles con marco reforzado y bandeja de plancha, y cruz de arriostre atrás. Largueros revisados por la app para 150 kg/m² (CUMPLE). Cambia largo, alto y fondo con «Pon tus medidas». Se abre en InnovApp → Carpintería Metálica.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/estante-industrial.json"
+      },
+      "portada": "plantillas-metales/portada-d-estante.jpg",
+      "precioSoles": 5.9,
+      "precioAntesSoles": 11.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas totales (largo × alto)",
+          "valor": "2.00 × 2.10 m × 0.60 m de fondo"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "41"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo Rectangular 60 x 30 x 1.2mm (32.0 m) · Tubo Cuadrado 2\" x 2\" x 2.0mm (8.4 m) · Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (5.6 m)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas»"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796139921421"
+    },
+    {
+      "clave": "m_d9a",
+      "titulo": "Diseño editable: Mesa comedor industrial 1.60 × 0.90 m",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Mesa de comedor estilo industrial para 6 personas: patas de 2\" × 2\", bastidor y travesaños en H, tablero de madera de 40 mm. Para vender muebles industriales; cambia las medidas con «Pon tus medidas». Se abre en InnovApp → Carpintería Metálica.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/mesa-comedor-industrial.json"
+      },
+      "portada": "plantillas-metales/portada-d-comedor.jpg",
+      "precioSoles": 5.9,
+      "precioAntesSoles": 11.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas totales (largo × alto)",
+          "valor": "1.60 × 0.74 m × 0.90 m de fondo"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "13"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo Rectangular 2\" x 1\" x 1.5mm (8.5 m) · Tubo Cuadrado 2\" x 2\" x 2.0mm (2.9 m)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas»"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796139922760"
+    },
+    {
+      "clave": "m_d9b",
+      "titulo": "Diseño editable: Escritorio industrial 1.20 × 0.60 m",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Escritorio estilo industrial con laterales de tubo 1.5\" × 1.5\", largueros, tablero y repisa de melamina de 18 mm. Se abre en InnovApp → Carpintería Metálica.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/escritorio-industrial.json"
+      },
+      "portada": "plantillas-metales/portada-d-escritorio.jpg",
+      "precioSoles": 5.9,
+      "precioAntesSoles": 11.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas totales (largo × alto)",
+          "valor": "1.20 × 0.75 m × 0.60 m de fondo"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "16"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (11.3 m)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas»"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796139923830"
+    },
+    {
+      "clave": "m_d9c",
+      "titulo": "Diseño editable: Cama metálica de 2 plazas",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Cama de 2 plazas para colchón de 1.40 × 1.90 m: bastidor de 2\" × 2\" a 30 cm del piso, 6 listones, larguero central, 5 patas y cabecera de 1.10 m con barrotes. Se abre en InnovApp → Carpintería Metálica.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/cama-dos-plazas.json"
+      },
+      "portada": "plantillas-metales/portada-d-cama.jpg",
+      "precioSoles": 5.9,
+      "precioAntesSoles": 11.9,
+      "destacado": true,
+      "detalles": [
+        {
+          "etiqueta": "Medidas totales (largo × alto)",
+          "valor": "1.40 × 1.10 m × 1.90 m de fondo"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "28"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo Rectangular 2\" x 1\" x 1.5mm (11.7 m) · Tubo Cuadrado 2\" x 2\" x 2.0mm (11.1 m) · Tubo Cuadrado 1\" x 1\" x 1.5mm (5.0 m)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas»"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796139924797"
+    },
+    {
+      "clave": "m_d9d",
+      "titulo": "Diseño editable: Litera metálica de 1 plaza",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Litera de 2 camas de 1 plaza (0.90 × 1.90 m): postes de 2\" × 2\", bastidores con 6 listones, baranda de seguridad arriba y escalera vertical. Revisada por la app (CUMPLE). Se abre en InnovApp → Carpintería Metálica.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/litera-una-plaza.json"
+      },
+      "portada": "plantillas-metales/portada-d-litera.jpg",
+      "precioSoles": 5.9,
+      "precioAntesSoles": 11.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas totales (largo × alto)",
+          "valor": "0.90 × 1.70 m × 1.90 m de fondo"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "34"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo Cuadrado 2\" x 2\" x 2.0mm (19.7 m) · Tubo Rectangular 2\" x 1\" x 1.5mm (10.8 m) · Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (5.6 m)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas»"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796139925797"
+    },
+    {
+      "clave": "m_d11",
+      "titulo": "Diseño editable: Mampara corrediza con vidrio 3.00 × 2.40 m",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Mampara de fierro de 2 hojas corredizas y 2 fijas con vidrio templado de 6 mm, marco de 3\" × 1.5\" y riel superior. Para cerrar balcones o separar ambientes. Se abre en InnovApp → Carpintería Metálica.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/mampara-corrediza-vidrio.json"
+      },
+      "portada": "plantillas-metales/portada-d-mampara.jpg",
+      "precioSoles": 5.9,
+      "precioAntesSoles": 11.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas totales (largo × alto)",
+          "valor": "3.00 × 2.40 m"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "21"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo Rectangular 2\" x 1\" x 1.5mm (20.4 m) · Tubo Rectangular 3\" x 1 1/2\" x 2.0mm (10.8 m) · Tubo Rectangular 60 x 40 x 1.2mm (6.0 m)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas»"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796139926896"
+    },
+    {
+      "clave": "m_d12",
+      "titulo": "Diseño editable: Portón levadizo 3.00 × 2.40 m",
+      "categoria": "Herrería",
+      "tipo": "plano",
+      "descripcion": "Portón levadizo (basculante) de una hoja para cochera: marco de 3\" × 2\", hoja con forro de plancha LAC 1/32\" en 3 paños, guías verticales, rieles al techo de 1.67 m, 4 rodamientos y 2 resortes. Abierto sale 77 cm a la calle. En 3D se abre (sube y queda bajo el techo). Se abre en InnovApp → Carpintería Metálica y se rearma con tus medidas.",
+      "plantilla": {
+        "modulo": "carpimetal",
+        "archivo": "plantillas-carpimetal/porton-levadizo.json"
+      },
+      "portada": "plantillas-metales/portada-d-levadizo.jpg",
+      "precioSoles": 5.9,
+      "precioAntesSoles": 11.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas del marco (ancho × alto)",
+          "valor": "3.00 × 2.40 m"
+        },
+        {
+          "etiqueta": "Sistema",
+          "valor": "Basculante de una hoja con guías y resortes"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "28 + 10 accesorios (4 rodamientos, 2 resortes, chapa, jalador, 2 topes)"
+        },
+        {
+          "etiqueta": "Perfiles principales",
+          "valor": "Tubo 3\" × 2\" × 2 mm (marco) · Tubo 2\" × 1\" × 2 mm (bastidor) · Tubo 2\" × 1\" × 1.5 mm (parantes y travesaños) · Ángulo 2\" × 2\" × 3/16\" (guías y rieles)"
+        },
+        {
+          "etiqueta": "Revisión de perfiles",
+          "valor": "CUMPLE (revisión de perfiles de la app)"
+        },
+        {
+          "etiqueta": "Se abre en",
+          "valor": "Carpintería Metálica · «Usar plantilla» · «Pon tus medidas» (se rearma: más ancho = más paños)"
+        }
+      ],
+      "tanda": 2,
+      "id": "bib_1796145240310"
+    },
+    {
+      "clave": "m_t2",
+      "titulo": "Cochera paraguas 6 × 5 m",
+      "categoria": "Techos Metálicos",
+      "tipo": "plano",
+      "descripcion": "Techo de cochera con UNA sola fila de columnas al centro y volados de 3 m a cada lado: entran autos por los dos lados sin chocar columnas. Columnas de 2.60 m libres, tijerales Pratt y aluzinc. Generada con el motor de Techos Metálicos de InnovApp y verificada con su memoria de cálculo (CUMPLE, con sismo E.030). Se abre con «Usar plantilla» y se ajusta con «Pon tus medidas»: 3D, despiece, metrado, costos, planos y presupuesto.",
+      "plantilla": {
+        "modulo": "techos",
+        "archivo": "plantillas/cochera-paraguas-6x5.json"
+      },
+      "portada": "plantillas-metales/portada-t-cochera-paraguas.jpg",
+      "precioSoles": 9.9,
+      "precioAntesSoles": 19.9,
+      "destacado": true,
+      "detalles": [
+        {
+          "etiqueta": "Medidas en planta",
+          "valor": "6.00 × 5.00 m"
+        },
+        {
+          "etiqueta": "Altura máxima",
+          "valor": "3.14 m"
+        },
+        {
+          "etiqueta": "Peso de la estructura",
+          "valor": "319 kg"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "148"
+        },
+        {
+          "etiqueta": "Memoria de cálculo",
+          "valor": "CUMPLE · sismo CUMPLE (fuerzas reales, método matricial)"
+        },
+        {
+          "etiqueta": "Anclaje",
+          "valor": "CUMPLE · Placa base 250×250×10 mm con 4 pernos J Ø 5/8\" (ASTM A307)"
+        },
+        {
+          "etiqueta": "Refuerzos",
+          "valor": "6 pies de amigo · 4 varillas en cruz"
+        },
+        {
+          "etiqueta": "Columnas",
+          "valor": "Tubo Cuadrado 5\" x 5\" x 3.0mm (125x125)"
+        },
+        {
+          "etiqueta": "Cordón superior",
+          "valor": "Tubo Rectangular 2\" x 1\" x 1.5mm (50x25)"
+        },
+        {
+          "etiqueta": "Cordón inferior",
+          "valor": "Tubo Rectangular 2\" x 1\" x 1.5mm (50x25)"
+        },
+        {
+          "etiqueta": "Montantes",
+          "valor": "Tubo Cuadrado 1\" x 1\" x 1.5mm (25x25)"
+        },
+        {
+          "etiqueta": "Diagonales",
+          "valor": "Tubo Cuadrado 1\" x 1\" x 1.5mm (25x25)"
+        },
+        {
+          "etiqueta": "Correas",
+          "valor": "Tubo Rectangular 2\" x 1\" x 1.5mm (50x25)"
+        },
+        {
+          "etiqueta": "Arriostres",
+          "valor": "Tubo Redondo Ø 3/4\" x 1.5mm (26.7mm)"
+        },
+        {
+          "etiqueta": "Tensores",
+          "valor": "Varilla lisa Ø 5/8\""
+        }
+      ],
+      "tanda": 3,
+      "id": "bib_1796140117738"
+    },
+    {
+      "clave": "m_t3",
+      "titulo": "Techo cola de pato 11.60 × 4.72 m",
+      "categoria": "Techos Metálicos",
+      "tipo": "plano",
+      "descripcion": "Cochera o patio techado SIN tijeral: 6 columnas, 3 vigas en abanico desde la columna del medio de atrás y volado de 1 m hacia la calle, cobertura en 2 paños. El caso real del Asistente (diagonales de 7.478 m). Generada con el motor de Techos Metálicos de InnovApp y verificada con su memoria de cálculo (CUMPLE, con sismo E.030). Se abre con «Usar plantilla» y se ajusta con «Pon tus medidas»: 3D, despiece, metrado, costos, planos y presupuesto.",
+      "plantilla": {
+        "modulo": "techos",
+        "archivo": "plantillas/cola-de-pato-11x5.json"
+      },
+      "portada": "plantillas-metales/portada-t-cola-pato.jpg",
+      "precioSoles": 9.9,
+      "precioAntesSoles": 19.9,
+      "destacado": true,
+      "detalles": [
+        {
+          "etiqueta": "Medidas en planta",
+          "valor": "14.06 × 5.72 m"
+        },
+        {
+          "etiqueta": "Altura máxima",
+          "valor": "3.57 m"
+        },
+        {
+          "etiqueta": "Peso de la estructura",
+          "valor": "1 161 kg"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "53"
+        },
+        {
+          "etiqueta": "Memoria de cálculo",
+          "valor": "CUMPLE · sismo CUMPLE (fuerzas reales, método matricial)"
+        },
+        {
+          "etiqueta": "Anclaje",
+          "valor": "CUMPLE · Placa base 250×250×12 mm con 4 pernos J Ø 5/8\" (ASTM A307)"
+        },
+        {
+          "etiqueta": "Refuerzos",
+          "valor": "21 pies de amigo"
+        },
+        {
+          "etiqueta": "Columnas",
+          "valor": "Tubo Cuadrado 6\" x 6\" x 3.0mm (150x150)"
+        },
+        {
+          "etiqueta": "Vigas principales",
+          "valor": "Tubo Cuadrado 4\" x 4\" x 2.0mm (100x100)"
+        },
+        {
+          "etiqueta": "Correas",
+          "valor": "Tubo Rectangular 6\" x 2\" x 3.0mm (150x50)"
+        },
+        {
+          "etiqueta": "Arriostres",
+          "valor": "Tubo Cuadrado 2\" x 2\" x 2.0mm (50x50)"
+        }
+      ],
+      "tanda": 3,
+      "id": "bib_1796140119154"
+    },
+    {
+      "clave": "m_t4",
+      "titulo": "Tribuna de losa deportiva 10 × 6 m",
+      "categoria": "Techos Metálicos",
+      "tipo": "plano",
+      "descripcion": "Techo de tribuna con 4.50 m de volado hacia la cancha y 2 filas de columnas atrás (ninguna adelante), caída del 10 % hacia la punta. Para losas deportivas, coliseos y graderías. Generada con el motor de Techos Metálicos de InnovApp y verificada con su memoria de cálculo (CUMPLE, con sismo E.030). Se abre con «Usar plantilla» y se ajusta con «Pon tus medidas»: 3D, despiece, metrado, costos, planos y presupuesto.",
+      "plantilla": {
+        "modulo": "techos",
+        "archivo": "plantillas/tribuna-10x6.json"
+      },
+      "portada": "plantillas-metales/portada-t-tribuna.jpg",
+      "precioSoles": 9.9,
+      "precioAntesSoles": 19.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas en planta",
+          "valor": "6.00 × 10.00 m"
+        },
+        {
+          "etiqueta": "Altura máxima",
+          "valor": "4.83 m"
+        },
+        {
+          "etiqueta": "Peso de la estructura",
+          "valor": "889 kg"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "148"
+        },
+        {
+          "etiqueta": "Memoria de cálculo",
+          "valor": "CUMPLE · sismo CUMPLE (fuerzas reales, método matricial)"
+        },
+        {
+          "etiqueta": "Anclaje",
+          "valor": "CUMPLE · Placa base 250×250×10 mm con 4 pernos J Ø 5/8\" (ASTM A307)"
+        },
+        {
+          "etiqueta": "Refuerzos",
+          "valor": "9 pies de amigo · 8 varillas en cruz"
+        },
+        {
+          "etiqueta": "Columnas",
+          "valor": "Tubo Cuadrado 4\" x 4\" x 3.0mm (100x100)"
+        },
+        {
+          "etiqueta": "Cordón superior",
+          "valor": "Tubo Rectangular 30mm x 50mm (3 x 5 cm) x 1.5mm Espesor [Carpintería]"
+        },
+        {
+          "etiqueta": "Cordón inferior",
+          "valor": "Tubo Cuadrado 1 1/2\" x 1 1/2\" x 2.0mm (38x38)"
+        },
+        {
+          "etiqueta": "Montantes",
+          "valor": "Tubo Cuadrado 1\" x 1\" x 1.5mm (25x25)"
+        },
+        {
+          "etiqueta": "Diagonales",
+          "valor": "Tubo Cuadrado 1\" x 1\" x 1.5mm (25x25)"
+        },
+        {
+          "etiqueta": "Correas",
+          "valor": "Tubo Rectangular 4\" x 2\" x 1.5mm (100x50)"
+        },
+        {
+          "etiqueta": "Arriostres",
+          "valor": "Tubo Redondo Ø 1 1/2\" x 2.0mm (48.3mm)"
+        },
+        {
+          "etiqueta": "Tensores",
+          "valor": "Varilla lisa Ø 5/8\""
+        }
+      ],
+      "tanda": 3,
+      "id": "bib_1796140120393"
+    },
+    {
+      "clave": "m_t5a",
+      "titulo": "Nave a dos aguas 15 × 30 m",
+      "categoria": "Techos Metálicos",
+      "tipo": "plano",
+      "descripcion": "Nave para almacén o taller: columnas de 6 m, 7 tijerales Pratt cada 5 m con 18 % de pendiente, correas y aluzinc TR4. Generada con el motor de Techos Metálicos de InnovApp y verificada con su memoria de cálculo (CUMPLE, con sismo E.030). Se abre con «Usar plantilla» y se ajusta con «Pon tus medidas»: 3D, despiece, metrado, costos, planos y presupuesto.",
+      "plantilla": {
+        "modulo": "techos",
+        "archivo": "plantillas/nave-2aguas-15x30.json"
+      },
+      "portada": "plantillas-metales/portada-t-nave-15x30.jpg",
+      "precioSoles": 9.9,
+      "precioAntesSoles": 19.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas en planta",
+          "valor": "15.00 × 30.00 m"
+        },
+        {
+          "etiqueta": "Altura máxima",
+          "valor": "7.35 m"
+        },
+        {
+          "etiqueta": "Peso de la estructura",
+          "valor": "5 609 kg"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "361"
+        },
+        {
+          "etiqueta": "Memoria de cálculo",
+          "valor": "CUMPLE · sismo CUMPLE (fuerzas reales, método matricial)"
+        },
+        {
+          "etiqueta": "Anclaje",
+          "valor": "CUMPLE · Placa base 300×300×16 mm con 4 pernos J Ø 5/8\" (ASTM A307)"
+        },
+        {
+          "etiqueta": "Refuerzos",
+          "valor": "14 pies de amigo · 8 varillas en cruz"
+        },
+        {
+          "etiqueta": "Columnas",
+          "valor": "Tubo Cuadrado 8\" x 8\" x 4.5mm (200x200)"
+        },
+        {
+          "etiqueta": "Cordón superior",
+          "valor": "Tubo Rectangular 3\" x 2\" x 2.5mm (75x50)"
+        },
+        {
+          "etiqueta": "Cordón inferior",
+          "valor": "Tubo Rectangular 3\" x 2\" x 2.5mm (75x50)"
+        },
+        {
+          "etiqueta": "Montantes",
+          "valor": "Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (38x38)"
+        },
+        {
+          "etiqueta": "Diagonales",
+          "valor": "Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (38x38)"
+        },
+        {
+          "etiqueta": "Correas",
+          "valor": "Perfil Z 6\" x 2.5\" x 2.0mm (150x65)"
+        },
+        {
+          "etiqueta": "Arriostres",
+          "valor": "Tubo Redondo Ø 2\" x 2.0mm (60.3mm)"
+        },
+        {
+          "etiqueta": "Tensores",
+          "valor": "Varilla lisa Ø 5/8\""
+        }
+      ],
+      "tanda": 3,
+      "id": "bib_1796140121689"
+    },
+    {
+      "clave": "m_t5b",
+      "titulo": "Nave a dos aguas 20 × 40 m",
+      "categoria": "Techos Metálicos",
+      "tipo": "plano",
+      "descripcion": "Nave industrial grande: columnas de 7 m, 9 tijerales Pratt cada 5 m con 18 % de pendiente, correas y aluzinc TR4. Generada con el motor de Techos Metálicos de InnovApp y verificada con su memoria de cálculo (CUMPLE, con sismo E.030). Se abre con «Usar plantilla» y se ajusta con «Pon tus medidas»: 3D, despiece, metrado, costos, planos y presupuesto.",
+      "plantilla": {
+        "modulo": "techos",
+        "archivo": "plantillas/nave-2aguas-20x40.json"
+      },
+      "portada": "plantillas-metales/portada-t-nave-20x40.jpg",
+      "precioSoles": 9.9,
+      "precioAntesSoles": 19.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas en planta",
+          "valor": "20.00 × 40.00 m"
+        },
+        {
+          "etiqueta": "Altura máxima",
+          "valor": "8.80 m"
+        },
+        {
+          "etiqueta": "Peso de la estructura",
+          "valor": "11 278 kg"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "579"
+        },
+        {
+          "etiqueta": "Memoria de cálculo",
+          "valor": "CUMPLE · sismo CUMPLE (fuerzas reales, método matricial)"
+        },
+        {
+          "etiqueta": "Anclaje",
+          "valor": "CUMPLE · Placa base 300×450×16 mm con 4 pernos J Ø 5/8\" (ASTM A307)"
+        },
+        {
+          "etiqueta": "Refuerzos",
+          "valor": "18 pies de amigo · 8 varillas en cruz"
+        },
+        {
+          "etiqueta": "Columnas",
+          "valor": "Viga W 12\" x 6 1/2\" (W12x26 - 310x165)"
+        },
+        {
+          "etiqueta": "Cordón superior",
+          "valor": "Tubo Cuadrado 3\" x 3\" x 2.5mm (75x75)"
+        },
+        {
+          "etiqueta": "Cordón inferior",
+          "valor": "Tubo Rectangular 4\" x 2\" x 2.5mm (100x50 - Recomendado E.090)"
+        },
+        {
+          "etiqueta": "Montantes",
+          "valor": "Tubo Cuadrado 2\" x 2\" x 2.0mm (50x50)"
+        },
+        {
+          "etiqueta": "Diagonales",
+          "valor": "Tubo Cuadrado 2\" x 2\" x 2.0mm (50x50)"
+        },
+        {
+          "etiqueta": "Correas",
+          "valor": "Perfil Z 6\" x 2.5\" x 2.0mm (150x65)"
+        },
+        {
+          "etiqueta": "Arriostres",
+          "valor": "Tubo Redondo Ø 2\" x 2.0mm (60.3mm)"
+        },
+        {
+          "etiqueta": "Tensores",
+          "valor": "Varilla lisa Ø 5/8\""
+        }
+      ],
+      "tanda": 3,
+      "id": "bib_1796140123754"
+    },
+    {
+      "clave": "m_t6a",
+      "titulo": "Nave ojival 15 × 30 m",
+      "categoria": "Techos Metálicos",
+      "tipo": "plano",
+      "descripcion": "Arco en punta (ojival) tipo coliseo: más alto al centro y el agua corre mejor. Columnas de 5 m, flecha 3.50 m y 7 arcos reticulados Warren. Generada con el motor de Techos Metálicos de InnovApp y verificada con su memoria de cálculo (CUMPLE, con sismo E.030). Se abre con «Usar plantilla» y se ajusta con «Pon tus medidas»: 3D, despiece, metrado, costos, planos y presupuesto.",
+      "plantilla": {
+        "modulo": "techos",
+        "archivo": "plantillas/nave-ojival-15x30.json"
+      },
+      "portada": "plantillas-metales/portada-t-ojival.jpg",
+      "precioSoles": 9.9,
+      "precioAntesSoles": 19.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas en planta",
+          "valor": "15.00 × 30.00 m"
+        },
+        {
+          "etiqueta": "Altura máxima",
+          "valor": "9.35 m"
+        },
+        {
+          "etiqueta": "Peso de la estructura",
+          "valor": "6 146 kg"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "368"
+        },
+        {
+          "etiqueta": "Memoria de cálculo",
+          "valor": "CUMPLE · sismo CUMPLE (fuerzas reales, método matricial)"
+        },
+        {
+          "etiqueta": "Anclaje",
+          "valor": "CUMPLE · Placa base 300×300×16 mm con 4 pernos J Ø 5/8\" (ASTM A307)"
+        },
+        {
+          "etiqueta": "Refuerzos",
+          "valor": "14 pies de amigo · 12 amarres entre columnas · 8 varillas en cruz"
+        },
+        {
+          "etiqueta": "Columnas",
+          "valor": "Tubo Cuadrado 8\" x 8\" x 4.5mm (200x200)"
+        },
+        {
+          "etiqueta": "Cordón superior",
+          "valor": "Tubo Cuadrado 3\" x 3\" x 2.5mm (75x75)"
+        },
+        {
+          "etiqueta": "Cordón inferior",
+          "valor": "Tubo Cuadrado 5\" x 5\" x 3.0mm (125x125)"
+        },
+        {
+          "etiqueta": "Montantes",
+          "valor": "Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (38x38)"
+        },
+        {
+          "etiqueta": "Diagonales",
+          "valor": "Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (38x38)"
+        },
+        {
+          "etiqueta": "Correas",
+          "valor": "Perfil Z 6\" x 2.5\" x 1.5mm (150x65)"
+        },
+        {
+          "etiqueta": "Arriostres",
+          "valor": "Tubo Redondo Ø 1 1/2\" x 2.0mm (48.3mm)"
+        },
+        {
+          "etiqueta": "Tensores",
+          "valor": "Varilla lisa Ø 5/8\""
+        }
+      ],
+      "tanda": 3,
+      "id": "bib_1796140126118"
+    },
+    {
+      "clave": "m_t6b",
+      "titulo": "Arco túnel 12 × 24 m",
+      "categoria": "Techos Metálicos",
+      "tipo": "plano",
+      "descripcion": "Arco casi de medio punto sobre columnas de 1.50 m (flecha 4.50 m): invernaderos, depósitos, canchas techadas. 7 arcos reticulados Warren. Generada con el motor de Techos Metálicos de InnovApp y verificada con su memoria de cálculo (CUMPLE, con sismo E.030). Se abre con «Usar plantilla» y se ajusta con «Pon tus medidas»: 3D, despiece, metrado, costos, planos y presupuesto.",
+      "plantilla": {
+        "modulo": "techos",
+        "archivo": "plantillas/tunel-12x24.json"
+      },
+      "portada": "plantillas-metales/portada-t-tunel.jpg",
+      "precioSoles": 9.9,
+      "precioAntesSoles": 19.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas en planta",
+          "valor": "12.00 × 24.00 m"
+        },
+        {
+          "etiqueta": "Altura máxima",
+          "valor": "6.60 m"
+        },
+        {
+          "etiqueta": "Peso de la estructura",
+          "valor": "2 537 kg"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "342"
+        },
+        {
+          "etiqueta": "Memoria de cálculo",
+          "valor": "CUMPLE · sismo CUMPLE (fuerzas reales, método matricial)"
+        },
+        {
+          "etiqueta": "Anclaje",
+          "valor": "CUMPLE · Placa base 250×250×10 mm con 4 pernos J Ø 5/8\" (ASTM A307)"
+        },
+        {
+          "etiqueta": "Refuerzos",
+          "valor": "8 varillas en cruz"
+        },
+        {
+          "etiqueta": "Columnas",
+          "valor": "Tubo Cuadrado 5\" x 5\" x 3.0mm (125x125)"
+        },
+        {
+          "etiqueta": "Cordón superior",
+          "valor": "Tubo Rectangular 3\" x 2\" x 2.5mm (75x50)"
+        },
+        {
+          "etiqueta": "Cordón inferior",
+          "valor": "Tubo Rectangular 3\" x 2\" x 2.5mm (75x50)"
+        },
+        {
+          "etiqueta": "Montantes",
+          "valor": "Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (38x38)"
+        },
+        {
+          "etiqueta": "Diagonales",
+          "valor": "Tubo Cuadrado 1 1/2\" x 1 1/2\" x 1.5mm (38x38)"
+        },
+        {
+          "etiqueta": "Correas",
+          "valor": "Tubo Rectangular 4\" x 2\" x 1.2mm (100x50)"
+        },
+        {
+          "etiqueta": "Arriostres",
+          "valor": "Tubo Redondo Ø 1 1/2\" x 2.0mm (48.3mm)"
+        },
+        {
+          "etiqueta": "Tensores",
+          "valor": "Varilla lisa Ø 5/8\""
+        }
+      ],
+      "tanda": 3,
+      "id": "bib_1796140128199"
+    },
+    {
+      "clave": "m_t7a",
+      "titulo": "Cochera a una agua 6 × 6 m",
+      "categoria": "Techos Metálicos",
+      "tipo": "plano",
+      "descripcion": "Cochera o patio techado A UNA AGUA que cae hacia la calle: 6 columnas (2.40 m adelante y 3.00 m atrás), 3 tijerales Pratt de 6 m y cobertura de aluzinc. Generada con el motor de Techos Metálicos de InnovApp y verificada con su memoria de cálculo (CUMPLE, con sismo E.030 y anclaje). Se abre con «Usar plantilla» y se ajusta con «Pon tus medidas»: 3D, despiece, metrado, costos, planos y presupuesto. Con «Cambiar caída» el agua puede ir hacia atrás o al costado.",
+      "plantilla": {
+        "modulo": "techos",
+        "archivo": "plantillas/cochera-una-agua-6x6.json"
+      },
+      "portada": "plantillas-metales/portada-t-cochera-una-agua.jpg",
+      "precioSoles": 9.9,
+      "precioAntesSoles": 19.9,
+      "destacado": true,
+      "detalles": [
+        {
+          "etiqueta": "Medidas en planta",
+          "valor": "6.00 × 6.00 m"
+        },
+        {
+          "etiqueta": "Altura máxima",
+          "valor": "3.00 m"
+        },
+        {
+          "etiqueta": "Peso de la estructura",
+          "valor": "404 kg"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "120"
+        },
+        {
+          "etiqueta": "Memoria de cálculo",
+          "valor": "CUMPLE · sismo CUMPLE (fuerzas reales, método matricial)"
+        },
+        {
+          "etiqueta": "Anclaje",
+          "valor": "CUMPLE · Placa base 250×250×10 mm con 4 pernos J Ø 5/8\" (ASTM A307)"
+        },
+        {
+          "etiqueta": "Refuerzos",
+          "valor": "6 pies de amigo · 8 varillas en cruz"
+        },
+        {
+          "etiqueta": "Columnas",
+          "valor": "Tubo Cuadrado 3\" x 3\" x 3.0mm (75x75)"
+        },
+        {
+          "etiqueta": "Cordón superior",
+          "valor": "Tubo Rectangular 2\" x 1\" x 1.5mm (50x25)"
+        },
+        {
+          "etiqueta": "Cordón inferior",
+          "valor": "Tubo Rectangular 2\" x 1\" x 1.5mm (50x25)"
+        },
+        {
+          "etiqueta": "Montantes",
+          "valor": "Tubo Cuadrado 1\" x 1\" x 1.5mm (25x25)"
+        },
+        {
+          "etiqueta": "Diagonales",
+          "valor": "Tubo Cuadrado 1\" x 1\" x 1.5mm (25x25)"
+        },
+        {
+          "etiqueta": "Correas",
+          "valor": "Tubo Rectangular 60 x 40 x 1.5mm (60x40 LAC ASTM A500)"
+        },
+        {
+          "etiqueta": "Arriostres",
+          "valor": "Tubo Redondo Ø 1\" x 2.0mm (33.4mm)"
+        },
+        {
+          "etiqueta": "Tensores",
+          "valor": "Varilla lisa Ø 5/8\""
+        }
+      ],
+      "tanda": 3,
+      "id": "bib_1796144736582"
+    },
+    {
+      "clave": "m_t7b",
+      "titulo": "Toldo de policarbonato 3 × 4 m",
+      "categoria": "Techos Metálicos",
+      "tipo": "plano",
+      "descripcion": "Toldo A UNA AGUA para patio, terraza o entrada: 4 m de frente y 3 m de fondo, cae hacia adelante (2.40 m y 2.70 m de alto), 3 tijerales Pratt livianos y cobertura de policarbonato alveolar de 6 mm que deja pasar la luz. Generada con el motor de Techos Metálicos de InnovApp y verificada con su memoria de cálculo (CUMPLE, con sismo E.030 y anclaje). Se abre con «Usar plantilla» y se ajusta con «Pon tus medidas»: 3D, despiece, metrado, costos, planos y presupuesto.",
+      "plantilla": {
+        "modulo": "techos",
+        "archivo": "plantillas/toldo-policarbonato-3x4.json"
+      },
+      "portada": "plantillas-metales/portada-t-toldo-policarbonato.jpg",
+      "precioSoles": 9.9,
+      "precioAntesSoles": 19.9,
+      "destacado": false,
+      "detalles": [
+        {
+          "etiqueta": "Medidas en planta",
+          "valor": "4.00 × 3.00 m"
+        },
+        {
+          "etiqueta": "Altura máxima",
+          "valor": "2.70 m"
+        },
+        {
+          "etiqueta": "Peso de la estructura",
+          "valor": "202 kg"
+        },
+        {
+          "etiqueta": "Piezas",
+          "valor": "80"
+        },
+        {
+          "etiqueta": "Memoria de cálculo",
+          "valor": "CUMPLE · sismo CUMPLE (fuerzas reales, método matricial)"
+        },
+        {
+          "etiqueta": "Anclaje",
+          "valor": "CUMPLE · Placa base 250×250×10 mm con 4 pernos J Ø 5/8\" (ASTM A307)"
+        },
+        {
+          "etiqueta": "Refuerzos",
+          "valor": "8 varillas en cruz"
+        },
+        {
+          "etiqueta": "Columnas",
+          "valor": "Tubo Cuadrado 3\" x 3\" x 3.0mm (75x75)"
+        },
+        {
+          "etiqueta": "Cordón superior",
+          "valor": "Tubo Rectangular 2\" x 1\" x 1.5mm (50x25)"
+        },
+        {
+          "etiqueta": "Cordón inferior",
+          "valor": "Tubo Rectangular 2\" x 1\" x 1.5mm (50x25)"
+        },
+        {
+          "etiqueta": "Montantes",
+          "valor": "Tubo Cuadrado 1\" x 1\" x 1.5mm (25x25)"
+        },
+        {
+          "etiqueta": "Diagonales",
+          "valor": "Tubo Cuadrado 1\" x 1\" x 1.5mm (25x25)"
+        },
+        {
+          "etiqueta": "Correas",
+          "valor": "Tubo Rectangular 2\" x 1\" x 1.5mm (50x25)"
+        },
+        {
+          "etiqueta": "Arriostres",
+          "valor": "Tubo Redondo Ø 3/4\" x 1.5mm (26.7mm)"
+        },
+        {
+          "etiqueta": "Tensores",
+          "valor": "Varilla lisa Ø 5/8\""
+        }
+      ],
+      "tanda": 3,
+      "id": "bib_1796144738289"
+    },
+    {
+      "clave": "m_g1",
+      "titulo": "Guía PDF: Catálogo de 30 diseños de rejas, barandas y portones",
+      "categoria": "Estructuras Metálicas",
+      "tipo": "documento",
+      "descripcion": "30 diseños dibujados a escala (10 rejas de ventana, 10 barandas y 10 portones) con sus medidas, los perfiles y metros que lleva cada uno, el peso aproximado y los kg por m². Para enseñárselo al cliente y cotizar rápido con el Cotizador por kg o por m².",
+      "archivo": "recursos/metales-catalogo-30-disenos.pdf",
+      "portada": "plantillas-metales/portada-g-catalogo.jpg",
+      "gratis": false,
+      "precioSoles": 12.9,
+      "detalles": [
+        {
+          "etiqueta": "Diseños",
+          "valor": "30 (rejas, barandas, portones)"
+        },
+        {
+          "etiqueta": "Cada uno",
+          "valor": "Medidas, perfiles con metros, kg y kg/m²"
+        },
+        {
+          "etiqueta": "Páginas",
+          "valor": "6 (A4)"
+        }
+      ],
+      "tanda": 4,
+      "precioAntesSoles": 24.9,
+      "id": "bib_1796140304520"
+    },
+    {
+      "clave": "m_g2",
+      "titulo": "Guía PDF: Tabla de perfiles comerciales en Perú",
+      "categoria": "Estructuras Metálicas",
+      "tipo": "documento",
+      "descripcion": "Peso por metro, por barra de 6 m y m² de pintura de los tubos cuadrados, rectangulares y redondos, ángulos, platinas, fierro liso y cuadrado, canales U, perfiles C/Z y vigas H, más el peso de 19 planchas (LAF, LAC, estriada y galvanizada). GRATIS para tu taller.",
+      "archivo": "recursos/metales-tabla-perfiles-peru.pdf",
+      "portada": "plantillas-metales/portada-g-perfiles.jpg",
+      "gratis": true,
+      "precioSoles": 0,
+      "detalles": [
+        {
+          "etiqueta": "Perfiles",
+          "valor": "+150"
+        },
+        {
+          "etiqueta": "Planchas",
+          "valor": "19"
+        },
+        {
+          "etiqueta": "Páginas",
+          "valor": "6 (A4)"
+        }
+      ],
+      "tanda": 4,
+      "id": "bib_1796140305472"
+    },
+    {
+      "clave": "m_g3",
+      "titulo": "Guía PDF: Trazado de escaleras paso a paso",
+      "categoria": "Estructuras Metálicas",
+      "tipo": "documento",
+      "descripcion": "Las reglas de la norma (RNE A.010), la escalera recta paso a paso con un ejemplo real de 2.70 m, el trazado del zanco con la escuadra, la escalera en L y en U con descanso y la escalera caracol (gajos, huella en la línea de paso y altura libre).",
+      "archivo": "recursos/metales-trazado-escaleras.pdf",
+      "portada": "plantillas-metales/portada-g-escaleras.jpg",
+      "gratis": false,
+      "precioSoles": 4.9,
+      "detalles": [
+        {
+          "etiqueta": "Tipos",
+          "valor": "Recta · L · U · caracol"
+        },
+        {
+          "etiqueta": "Ejemplo",
+          "valor": "2.70 m: 16 contrapasos de 0.169 y paso 0.293"
+        },
+        {
+          "etiqueta": "Páginas",
+          "valor": "2 (A4)"
+        }
+      ],
+      "tanda": 4,
+      "precioAntesSoles": 9.9,
+      "id": "bib_1796140306426"
+    },
+    {
+      "clave": "m_g4",
+      "titulo": "Guía PDF: Correas y tijerales rápidos",
+      "categoria": "Estructuras Metálicas",
+      "tipo": "documento",
+      "descripcion": "Qué perfiles llevan las naves a dos aguas de 6 a 20 m de luz (columnas, cordones, montantes, diagonales y correas) y cuántos kg/m² pesan, sacado del motor de cálculo de Techos Metálicos de InnovApp con la memoria en CUMPLE. Más las reglas rápidas del tijeral y de las correas para presupuestar.",
+      "archivo": "recursos/metales-correas-tijerales.pdf",
+      "portada": "plantillas-metales/portada-g-correas.jpg",
+      "gratis": false,
+      "precioSoles": 6.9,
+      "detalles": [
+        {
+          "etiqueta": "Luces",
+          "valor": "6, 8, 10, 12, 15, 18 y 20 m"
+        },
+        {
+          "etiqueta": "Fuente",
+          "valor": "Motor de Techos de InnovApp (CUMPLE)"
+        },
+        {
+          "etiqueta": "Páginas",
+          "valor": "2 (A4)"
+        }
+      ],
+      "tanda": 4,
+      "precioAntesSoles": 12.9,
+      "id": "bib_1796140307373"
+    },
+    {
+      "clave": "m_g5",
+      "titulo": "Guía PDF: Checklist de instalación",
+      "categoria": "Estructuras Metálicas",
+      "tipo": "documento",
+      "descripcion": "Listas para revisar antes de entregar: portón (batiente o corredizo), escalera metálica, techo metálico, cerco perimétrico y la entrega al cliente, con datos de la obra y firmas.",
+      "archivo": "recursos/metales-checklist-instalacion.pdf",
+      "portada": "plantillas-metales/portada-g-checklist.jpg",
+      "gratis": false,
+      "precioSoles": 4.9,
+      "detalles": [
+        {
+          "etiqueta": "Trabajos",
+          "valor": "Portón · escalera · techo · cerco"
+        },
+        {
+          "etiqueta": "Para",
+          "valor": "Imprimir una por obra"
+        },
+        {
+          "etiqueta": "Páginas",
+          "valor": "2 (A4)"
+        }
+      ],
+      "tanda": 4,
+      "precioAntesSoles": 9.9,
+      "id": "bib_1796140308477"
+    },
+    {
+      "clave": "m_g6",
+      "titulo": "Guía PDF: Simbología de soldadura AWS",
+      "categoria": "Estructuras Metálicas",
+      "tipo": "documento",
+      "descripcion": "Cómo leer el símbolo de soldadura (AWS A2.4): línea de referencia, flecha, lado, filete, bisel, campo, todo alrededor e intermitente, con ejemplos de carpintería metálica y estructuras.",
+      "archivo": "recursos/metales-simbologia-soldadura.pdf",
+      "portada": "plantillas-metales/portada-g-simbologia.jpg",
+      "gratis": false,
+      "precioSoles": 4.9,
+      "detalles": [
+        {
+          "etiqueta": "Norma",
+          "valor": "AWS A2.4"
+        },
+        {
+          "etiqueta": "Incluye",
+          "valor": "Ejemplos de taller"
+        },
+        {
+          "etiqueta": "Páginas",
+          "valor": "3 (A4)"
+        }
+      ],
+      "tanda": 4,
+      "precioAntesSoles": 9.9,
+      "id": "bib_1796140309367"
+    }
+  ],
+  "paquetes_metales": [
+    {
+      "clave": "paq_cotiza_cobra",
+      "nombre": "Cotiza y Cobra Metalero",
+      "precioSoles": 29.9,
+      "color": "ambar",
+      "destacado": true,
+      "descripcion": "Todo para cotizar bien y cobrar seguro: cotizador por kg, cotizador de portones y rejas por m², tarifario de mano de obra, consumo de soldadura y discos, pintura anticorrosiva, más el acuerdo de trabajo y el acta de entrega con garantía (Word). Suelto: S/ 64.30.",
+      "recursos_por_titulo": [
+        "Plantilla Excel: Cotizador de estructura metálica por kg",
+        "Plantilla Excel: Cotizador de portones, puertas y rejas por m²",
+        "Plantilla Excel: Tarifario de mano de obra metálica",
+        "Plantilla Excel: Consumo de soldadura, discos y gas",
+        "Plantilla Excel: Pintura anticorrosiva y esmalte",
+        "Plantilla Word: Acuerdo de trabajo",
+        "Plantilla Word: Acta de entrega y certificado de garantía"
+      ],
+      "cursos": [],
+      "suelto": 64.3,
+      "recursos_ids": {
+        "Plantilla Word: Acuerdo de trabajo": "bib_1794875835524",
+        "Plantilla Word: Acta de entrega y certificado de garantía": "bib_1794875834636",
+        "Plantilla Excel: Cotizador de estructura metálica por kg": "bib_1796139462348",
+        "Plantilla Excel: Cotizador de portones, puertas y rejas por m²": "bib_1796139463673",
+        "Plantilla Excel: Tarifario de mano de obra metálica": "bib_1796139464802",
+        "Plantilla Excel: Consumo de soldadura, discos y gas": "bib_1796139467189",
+        "Plantilla Excel: Pintura anticorrosiva y esmalte": "bib_1796139468322"
+      },
+      "faltan_ids": []
+    },
+    {
+      "clave": "paq_kit_taller",
+      "nombre": "Kit del Taller Metálico",
+      "precioSoles": 49.9,
+      "color": "indigo",
+      "destacado": false,
+      "descripcion": "12 diseños editables de Carpintería Metálica (portones, puertas, rejas, baranda, ventana, escaleras recta, en L, en U y caracol, cerco) que se abren en la app con «Pon tus medidas», más el cotizador de portones y rejas por m² y la cotización profesional. Suelto: S/ 100.50.",
+      "suelto": 100.5,
+      "recursos_por_titulo": [
+        "Diseño editable: Portón corredizo de cochera 3.90 × 2.40 m",
+        "Diseño editable: Puerta principal de dos hojas 1.60 × 2.40 m",
+        "Diseño editable: Reja de ventana 1.50 × 1.20 m",
+        "Diseño editable: Baranda de terraza 4.00 × 1.00 m",
+        "Diseño editable: Escalera recta a segundo piso",
+        "Diseño editable: Portón batiente de dos hojas 3.00 × 2.20 m",
+        "Diseño editable: Ventana de fierro con vidrio 1.80 × 1.20 m",
+        "Diseño editable: Escalera en L con descanso",
+        "Diseño editable: Escalera caracol Ø 1.60 m",
+        "Diseño editable: Escalera en U con descanso",
+        "Diseño editable: Cerco perimétrico 10 m",
+        "Diseño editable: Puerta de calle de una hoja 1.00 × 2.20 m",
+        "Plantilla Excel: Cotizador de portones, puertas y rejas por m²",
+        "Plantilla Excel: Cotización profesional",
+        "Diseño editable: Portón levadizo 3.00 × 2.40 m"
+      ],
+      "cursos": [],
+      "recursos_ids": {
+        "Diseño editable: Portón corredizo de cochera 3.90 × 2.40 m": "bib_1794875836611",
+        "Diseño editable: Puerta principal de dos hojas 1.60 × 2.40 m": "bib_1794875837749",
+        "Diseño editable: Reja de ventana 1.50 × 1.20 m": "bib_1794875839174",
+        "Diseño editable: Baranda de terraza 4.00 × 1.00 m": "bib_1794875840239",
+        "Diseño editable: Escalera recta a segundo piso": "bib_1794875841279",
+        "Diseño editable: Portón batiente de dos hojas 3.00 × 2.20 m": "bib_1794920094952",
+        "Diseño editable: Ventana de fierro con vidrio 1.80 × 1.20 m": "bib_1794920095810",
+        "Diseño editable: Escalera en L con descanso": "bib_1794920096656",
+        "Plantilla Excel: Cotización profesional": "bib_1794875832031",
+        "Diseño editable: Escalera caracol Ø 1.60 m": "bib_1796139911829",
+        "Diseño editable: Escalera en U con descanso": "bib_1796139913328",
+        "Diseño editable: Cerco perimétrico 10 m": "bib_1796139914581",
+        "Diseño editable: Puerta de calle de una hoja 1.00 × 2.20 m": "bib_1796139915920",
+        "Plantilla Excel: Cotizador de portones, puertas y rejas por m²": "bib_1796139463673",
+        "Diseño editable: Portón levadizo 3.00 × 2.40 m": "bib_1796145240310"
+      },
+      "faltan_ids": []
+    },
+    {
+      "clave": "paq_escaleras",
+      "nombre": "Escaleras completas",
+      "precioSoles": 19.9,
+      "color": "esmeralda",
+      "destacado": false,
+      "descripcion": "Las 4 escaleras editables (recta, en L, en U y caracol), la calculadora de escaleras en Excel y la guía de trazado paso a paso. Suelto: S/ 40.40.",
+      "suelto": 40.4,
+      "recursos_por_titulo": [
+        "Diseño editable: Escalera caracol Ø 1.60 m",
+        "Diseño editable: Escalera en U con descanso",
+        "Diseño editable: Escalera recta a segundo piso",
+        "Diseño editable: Escalera en L con descanso",
+        "Plantilla Excel: Calculadora de escaleras",
+        "Guía PDF: Trazado de escaleras paso a paso"
+      ],
+      "cursos": [],
+      "recursos_ids": {
+        "Diseño editable: Escalera recta a segundo piso": "bib_1794875841279",
+        "Diseño editable: Escalera en L con descanso": "bib_1794920096656",
+        "Diseño editable: Escalera caracol Ø 1.60 m": "bib_1796139911829",
+        "Diseño editable: Escalera en U con descanso": "bib_1796139913328",
+        "Plantilla Excel: Calculadora de escaleras": "bib_1796139471133",
+        "Guía PDF: Trazado de escaleras paso a paso": "bib_1796140306426"
+      },
+      "faltan_ids": []
+    },
+    {
+      "clave": "paq_techos_naves",
+      "nombre": "Techos y Naves",
+      "precioSoles": 69.9,
+      "color": "ambar",
+      "destacado": false,
+      "descripcion": "Todas las plantillas de techos de la Academia (naves parabólicas, a dos aguas, ojival, túnel, cocheras, cola de pato, tribuna, casa a cuatro aguas) con memoria CUMPLE, las plantillas Excel de techos y la guía de correas y tijerales. Suelto: S/ 249.40.",
+      "suelto": 249.4,
+      "recursos_por_titulo": [
+        "Nave parabólica 12 × 24 m",
+        "Nave parabólica 15 × 30 m",
+        "Nave parabólica 20 × 40 m",
+        "Taller a dos aguas 10 × 16 m",
+        "Casa a cuatro aguas 8 × 12 m",
+        "Nave parabólica 10 × 20 m",
+        "Nave parabólica 18 × 36 m",
+        "Nave a dos aguas 12 × 24 m",
+        "Cochera paraguas 6 × 5 m",
+        "Techo cola de pato 11.60 × 4.72 m",
+        "Tribuna de losa deportiva 10 × 6 m",
+        "Nave a dos aguas 15 × 30 m",
+        "Nave a dos aguas 20 × 40 m",
+        "Nave ojival 15 × 30 m",
+        "Arco túnel 12 × 24 m",
+        "Plantilla Excel: Nave parabólica",
+        "Plantilla Excel: Techo a dos aguas",
+        "Plantilla Excel: Techo a cuatro aguas",
+        "Plantilla Excel: Techo a una agua",
+        "Plantilla Excel: Arcotecho",
+        "Plantilla Excel: Techo mariposa",
+        "Plantilla Excel: Techo diente de sierra",
+        "Plantilla Excel: Pérgola metálica",
+        "Guía PDF: Correas y tijerales rápidos",
+        "Cochera a una agua 6 × 6 m",
+        "Toldo de policarbonato 3 × 4 m"
+      ],
+      "cursos": [],
+      "recursos_ids": {
+        "Nave parabólica 12 × 24 m": "bib_1794716027340",
+        "Nave parabólica 15 × 30 m": "bib_1794716037486",
+        "Nave parabólica 20 × 40 m": "bib_1794716038478",
+        "Taller a dos aguas 10 × 16 m": "bib_1794812199343",
+        "Casa a cuatro aguas 8 × 12 m": "bib_1794812202386",
+        "Nave parabólica 10 × 20 m": "bib_1794812203641",
+        "Nave parabólica 18 × 36 m": "bib_1794812205155",
+        "Nave a dos aguas 12 × 24 m": "bib_1794837565641",
+        "Plantilla Excel: Nave parabólica": "bib_1794874514436",
+        "Plantilla Excel: Techo a dos aguas": "bib_1794874515477",
+        "Plantilla Excel: Techo a cuatro aguas": "bib_1794874516538",
+        "Plantilla Excel: Techo a una agua": "bib_1794874517583",
+        "Plantilla Excel: Arcotecho": "bib_1794874518657",
+        "Plantilla Excel: Techo mariposa": "bib_1794920090880",
+        "Plantilla Excel: Techo diente de sierra": "bib_1794920091907",
+        "Plantilla Excel: Pérgola metálica": "bib_1794920093028",
+        "Cochera paraguas 6 × 5 m": "bib_1796140117738",
+        "Techo cola de pato 11.60 × 4.72 m": "bib_1796140119154",
+        "Tribuna de losa deportiva 10 × 6 m": "bib_1796140120393",
+        "Nave a dos aguas 15 × 30 m": "bib_1796140121689",
+        "Nave a dos aguas 20 × 40 m": "bib_1796140123754",
+        "Nave ojival 15 × 30 m": "bib_1796140126118",
+        "Arco túnel 12 × 24 m": "bib_1796140128199",
+        "Guía PDF: Correas y tijerales rápidos": "bib_1796140307373",
+        "Cochera a una agua 6 × 6 m": "bib_1796144736582",
+        "Toldo de policarbonato 3 × 4 m": "bib_1796144738289"
+      },
+      "faltan_ids": []
+    },
+    {
+      "clave": "paq_mega_metales",
+      "nombre": "Mega Pack Metales",
+      "precioSoles": 99.9,
+      "color": "rosa",
+      "destacado": true,
+      "descripcion": "TODO el material de metales de la Academia (sin cursos): diseños de Carpintería Metálica, plantillas de techos, herramientas Excel de costos, guías PDF y los documentos para el acuerdo y la entrega. Suelto: S/ 510.70.",
+      "suelto": 510.7,
+      "recursos_por_titulo": [
+        "Arco túnel 12 × 24 m",
+        "Casa a cuatro aguas 8 × 12 m",
+        "Cochera paraguas 6 × 5 m",
+        "Diseño editable: Baranda de escalera recta",
+        "Diseño editable: Baranda de terraza 4.00 × 1.00 m",
+        "Diseño editable: Cama metálica de 2 plazas",
+        "Diseño editable: Cerco perimétrico 10 m",
+        "Diseño editable: Escalera caracol Ø 1.60 m",
+        "Diseño editable: Escalera en L con descanso",
+        "Diseño editable: Escalera en U con descanso",
+        "Diseño editable: Escalera recta a segundo piso",
+        "Diseño editable: Escritorio industrial 1.20 × 0.60 m",
+        "Diseño editable: Estante industrial de carga 2.00 × 0.60 × 2.10 m",
+        "Diseño editable: Litera metálica de 1 plaza",
+        "Diseño editable: Mampara corrediza con vidrio 3.00 × 2.40 m",
+        "Diseño editable: Mesa comedor industrial 1.60 × 0.90 m",
+        "Diseño editable: Mesa de trabajo de taller 2.00 × 0.80 m",
+        "Diseño editable: Portón batiente de dos hojas 3.00 × 2.20 m",
+        "Diseño editable: Portón corredizo de cochera 3.90 × 2.40 m",
+        "Diseño editable: Puerta de calle de una hoja 1.00 × 2.20 m",
+        "Diseño editable: Puerta principal de dos hojas 1.60 × 2.40 m",
+        "Diseño editable: Puerta reja de protección 1.00 × 2.20 m",
+        "Diseño editable: Reja de ventana 1.50 × 1.20 m",
+        "Diseño editable: Ventana de fierro con vidrio 1.80 × 1.20 m",
+        "Guía PDF: Catálogo de 30 diseños de rejas, barandas y portones",
+        "Guía PDF: Checklist de instalación",
+        "Guía PDF: Correas y tijerales rápidos",
+        "Guía PDF: Simbología de soldadura AWS",
+        "Guía PDF: Trazado de escaleras paso a paso",
+        "Nave a dos aguas 12 × 24 m",
+        "Nave a dos aguas 15 × 30 m",
+        "Nave a dos aguas 20 × 40 m",
+        "Nave ojival 15 × 30 m",
+        "Nave parabólica 10 × 20 m",
+        "Nave parabólica 12 × 24 m",
+        "Nave parabólica 15 × 30 m",
+        "Nave parabólica 18 × 36 m",
+        "Nave parabólica 20 × 40 m",
+        "Plantilla Excel: Arcotecho",
+        "Plantilla Excel: Calculadora de escaleras",
+        "Plantilla Excel: Consumo de soldadura, discos y gas",
+        "Plantilla Excel: Control de compras y almacén del taller",
+        "Plantilla Excel: Cotización profesional",
+        "Plantilla Excel: Cotizador de estructura metálica por kg",
+        "Plantilla Excel: Cotizador de portones, puertas y rejas por m²",
+        "Plantilla Excel: Nave parabólica",
+        "Plantilla Excel: Pintura anticorrosiva y esmalte",
+        "Plantilla Excel: Pérgola metálica",
+        "Plantilla Excel: Tabla de pesos de perfiles y planchas",
+        "Plantilla Excel: Tarifario de mano de obra metálica",
+        "Plantilla Excel: Techo a cuatro aguas",
+        "Plantilla Excel: Techo a dos aguas",
+        "Plantilla Excel: Techo a una agua",
+        "Plantilla Excel: Techo diente de sierra",
+        "Plantilla Excel: Techo mariposa",
+        "Plantilla Word: Acta de entrega y certificado de garantía",
+        "Plantilla Word: Acuerdo de trabajo",
+        "Taller a dos aguas 10 × 16 m",
+        "Techo cola de pato 11.60 × 4.72 m",
+        "Tribuna de losa deportiva 10 × 6 m",
+        "Cochera a una agua 6 × 6 m",
+        "Toldo de policarbonato 3 × 4 m",
+        "Diseño editable: Portón levadizo 3.00 × 2.40 m"
+      ],
+      "cursos": [],
+      "recursos_ids": {
+        "Casa a cuatro aguas 8 × 12 m": "bib_1794812202386",
+        "Diseño editable: Baranda de terraza 4.00 × 1.00 m": "bib_1794875840239",
+        "Diseño editable: Escalera en L con descanso": "bib_1794920096656",
+        "Diseño editable: Escalera recta a segundo piso": "bib_1794875841279",
+        "Diseño editable: Portón batiente de dos hojas 3.00 × 2.20 m": "bib_1794920094952",
+        "Diseño editable: Portón corredizo de cochera 3.90 × 2.40 m": "bib_1794875836611",
+        "Diseño editable: Puerta principal de dos hojas 1.60 × 2.40 m": "bib_1794875837749",
+        "Diseño editable: Reja de ventana 1.50 × 1.20 m": "bib_1794875839174",
+        "Diseño editable: Ventana de fierro con vidrio 1.80 × 1.20 m": "bib_1794920095810",
+        "Nave a dos aguas 12 × 24 m": "bib_1794837565641",
+        "Nave parabólica 10 × 20 m": "bib_1794812203641",
+        "Nave parabólica 12 × 24 m": "bib_1794716027340",
+        "Nave parabólica 15 × 30 m": "bib_1794716037486",
+        "Nave parabólica 18 × 36 m": "bib_1794812205155",
+        "Nave parabólica 20 × 40 m": "bib_1794716038478",
+        "Plantilla Excel: Arcotecho": "bib_1794874518657",
+        "Plantilla Excel: Cotización profesional": "bib_1794875832031",
+        "Plantilla Excel: Nave parabólica": "bib_1794874514436",
+        "Plantilla Excel: Pérgola metálica": "bib_1794920093028",
+        "Plantilla Excel: Techo a cuatro aguas": "bib_1794874516538",
+        "Plantilla Excel: Techo a dos aguas": "bib_1794874515477",
+        "Plantilla Excel: Techo a una agua": "bib_1794874517583",
+        "Plantilla Excel: Techo diente de sierra": "bib_1794920091907",
+        "Plantilla Excel: Techo mariposa": "bib_1794920090880",
+        "Plantilla Word: Acta de entrega y certificado de garantía": "bib_1794875834636",
+        "Plantilla Word: Acuerdo de trabajo": "bib_1794875835524",
+        "Taller a dos aguas 10 × 16 m": "bib_1794812199343",
+        "Arco túnel 12 × 24 m": "bib_1796140128199",
+        "Cochera paraguas 6 × 5 m": "bib_1796140117738",
+        "Diseño editable: Baranda de escalera recta": "bib_1796139918414",
+        "Diseño editable: Cama metálica de 2 plazas": "bib_1796139924797",
+        "Diseño editable: Cerco perimétrico 10 m": "bib_1796139914581",
+        "Diseño editable: Escalera caracol Ø 1.60 m": "bib_1796139911829",
+        "Diseño editable: Escalera en U con descanso": "bib_1796139913328",
+        "Diseño editable: Escritorio industrial 1.20 × 0.60 m": "bib_1796139923830",
+        "Diseño editable: Estante industrial de carga 2.00 × 0.60 × 2.10 m": "bib_1796139921421",
+        "Diseño editable: Litera metálica de 1 plaza": "bib_1796139925797",
+        "Diseño editable: Mampara corrediza con vidrio 3.00 × 2.40 m": "bib_1796139926896",
+        "Diseño editable: Mesa comedor industrial 1.60 × 0.90 m": "bib_1796139922760",
+        "Diseño editable: Mesa de trabajo de taller 2.00 × 0.80 m": "bib_1796139919922",
+        "Diseño editable: Puerta de calle de una hoja 1.00 × 2.20 m": "bib_1796139915920",
+        "Diseño editable: Puerta reja de protección 1.00 × 2.20 m": "bib_1796139917066",
+        "Nave a dos aguas 15 × 30 m": "bib_1796140121689",
+        "Nave a dos aguas 20 × 40 m": "bib_1796140123754",
+        "Nave ojival 15 × 30 m": "bib_1796140126118",
+        "Plantilla Excel: Calculadora de escaleras": "bib_1796139471133",
+        "Plantilla Excel: Consumo de soldadura, discos y gas": "bib_1796139467189",
+        "Plantilla Excel: Control de compras y almacén del taller": "bib_1796139469719",
+        "Plantilla Excel: Cotizador de estructura metálica por kg": "bib_1796139462348",
+        "Plantilla Excel: Cotizador de portones, puertas y rejas por m²": "bib_1796139463673",
+        "Plantilla Excel: Pintura anticorrosiva y esmalte": "bib_1796139468322",
+        "Plantilla Excel: Tabla de pesos de perfiles y planchas": "bib_1796139466007",
+        "Plantilla Excel: Tarifario de mano de obra metálica": "bib_1796139464802",
+        "Techo cola de pato 11.60 × 4.72 m": "bib_1796140119154",
+        "Tribuna de losa deportiva 10 × 6 m": "bib_1796140120393",
+        "Guía PDF: Catálogo de 30 diseños de rejas, barandas y portones": "bib_1796140304520",
+        "Guía PDF: Checklist de instalación": "bib_1796140308477",
+        "Guía PDF: Correas y tijerales rápidos": "bib_1796140307373",
+        "Guía PDF: Simbología de soldadura AWS": "bib_1796140309367",
+        "Guía PDF: Trazado de escaleras paso a paso": "bib_1796140306426",
+        "Cochera a una agua 6 × 6 m": "bib_1796144736582",
+        "Toldo de policarbonato 3 × 4 m": "bib_1796144738289",
+        "Diseño editable: Portón levadizo 3.00 × 2.40 m": "bib_1796145240310"
+      },
+      "faltan_ids": []
     }
   ]
 }
